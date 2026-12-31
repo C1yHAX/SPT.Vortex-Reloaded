@@ -6,6 +6,8 @@ This is an extension for Vortex, the mod manager. It installs into Vortex, not i
 
 The extension is whereismysockat's work. This repository carries it to SPT 4.1.2; the only thing changed is the Linux launch script, described below.
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H5P82DEXYH)
+
 ## What it does
 
 Adds Escape From Tarkov: SPT to Vortex's game list. Vortex finds your install by looking for `EscapeFromTarkov.exe`, then treats the SPT folder itself as the destination, so a mod archive laid out with `BepInEx/plugins/` or `user/mods/` inside it lands exactly where it belongs. From there you get the normal Vortex handling — enable, disable, remove, and see what you actually have installed.
